@@ -1,2 +1,2 @@
-- Hello, my name Sahsa
-- Im making Undertale AU > Scientific of DeTermination Technology(SoDTT/sciencetale)
+- Hello, my name Sasha
+- Im making Undertale AU > Science of DeTermination Technology
