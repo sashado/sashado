@@ -1,2 +1,10 @@
-- Hello, my name Sasha
-- Im making Undertale AU > Science of DeTermination Technology
+- Hello, my name is **Alexander Dobrov** (also known as **sashado**).
+- Currently a student at a Technical School, developing Undertale fangames and custom tools in **Godot**.
+- My Undertale AUs & projects:
+  - **Science of DeTermination Technology** *(in development)*
+  - [**ULTIMATUM**](https://gamejolt.com/games/ULTIMATUM/1107836 "ULTIMATUM by sashado on Game Jolt") — a complete Dusttale fangame built on the JAUTE engine
+  - **DustTrust X — Godot Port** *(native port from scratch, in development)*
+- Collaborations & other work:
+  - [**UDTale**](https://gamejolt.com/games/UDTale/1095978 "UDTale by dust120 on Game Jolt") — mentor / coding advisor ("teacher")
+  - **DustShift** *(in development)* — porting attacks from collab contributors into the engine
+- Sometimes I go all-in on hyper-specific rabbit holes and build weird stuff (like a [670-glyph pixel-perfect Papyrus font](https://github.com/sashado/undertale_fonts "Undertale Fonts") from scratch in 3 hours).
